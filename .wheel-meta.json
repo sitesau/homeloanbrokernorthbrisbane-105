@@ -1,0 +1,18 @@
+{
+  "wheel_id": 97,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-105",
+  "project": "first-home-buyer-loan-north-brisbane-comparison-h-105",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-002",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "first home buyer loan north brisbane comparison",
+  "intended_url": "https://aumedia.neocities.org/first-home-buyer-loan-north-brisbane-comparison-h-105/index.html",
+  "links": [
+    {
+      "target_url": "https://first-home-buyer-loan-north-brisbane-h-151.surge.sh/",
+      "anchor": "first home buyer loan north brisbane",
+      "rel": "follow"
+    }
+  ]
+}
